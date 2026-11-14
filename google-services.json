@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "257977905480",
+    "project_id": "kerala-lottery-343ef",
+    "storage_bucket": "kerala-lottery-343ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:5c6d7b75ec3fd67d4f437d",
+        "android_client_info": {
+          "package_name": "com.bhagyathara.lotteryresult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:26bd77659297a3724f437d",
+        "android_client_info": {
+          "package_name": "com.dhanalekshmi.lotteryresult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:61b2e1fe36bc170b4f437d",
+        "android_client_info": {
+          "package_name": "com.keralalottery.liveresult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:bc0c51e6f1ed696f4f437d",
+        "android_client_info": {
+          "package_name": "com.lottery.kerala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:6f9f1a81d7738e3b4f437d",
+        "android_client_info": {
+          "package_name": "com.samrudhi.lotteryresult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257977905480:android:9eb3b018430d871f4f437d",
+        "android_client_info": {
+          "package_name": "com.sthreesakthi.lotteryresult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCE1Tdu-26X3_m9mlrbeOOCneMGkM2cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

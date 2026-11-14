@@ -1,0 +1,32 @@
+{
+  "cli": {
+    "version": ">= 20.1.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_FCM_TOPIC": "samrudhi_lottery_test"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_FCM_TOPIC": "samrudhi_lottery_test"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_FCM_TOPIC": "samrudhi_lottery"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

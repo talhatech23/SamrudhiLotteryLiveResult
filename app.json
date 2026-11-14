@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Samrudhi Lottery Live Result",
+    "slug": "samrudhi_lottery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.samrudhi.lotteryresult"
+    },
+    "android": {
+      "icon": "./assets/app-icon.png",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "backgroundImage": "./assets/adaptive-background.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#06402B"
+      },
+      "package": "com.samrudhi.lotteryresult",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#06402B",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 240
+        }
+      ],
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "results",
+          "icon": "./assets/notification-icon.png",
+          "color": "#0E7A50"
+        }
+      ]
+    ]
+  }
+}
