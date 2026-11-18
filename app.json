@@ -8,7 +8,7 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.samrudhi.lotteryresult"
+      "bundleIdentifier": "com.samrudhi.lotteryresults"
     },
     "android": {
       "icon": "./assets/app-icon.png",
@@ -19,7 +19,7 @@
         "monochromeImage": "./assets/adaptive-monochrome.png",
         "backgroundColor": "#06402B"
       },
-      "package": "com.samrudhi.lotteryresult",
+      "package": "com.samrudhi.lotteryresults",
       "googleServicesFile": "./google-services.json"
     },
     "web": {
