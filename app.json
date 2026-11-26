@@ -44,6 +44,12 @@
           "color": "#0E7A50"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e1f01fe9-c289-4718-8b1b-9d2f5bb8fd34"
+      }
+    },
+    "owner": "processapps"
   }
 }

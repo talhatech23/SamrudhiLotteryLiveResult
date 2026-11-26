@@ -25,6 +25,7 @@ module.exports = ({ config }) => ({
     pushTokenRegistrationUrl: process.env.EXPO_PUBLIC_PUSH_TOKEN_REGISTRATION_URL,
   },
   plugins: [
+    './plugins/withManifestConflictFix',
     ...(config.plugins || []),
     [
       'expo-build-properties',
