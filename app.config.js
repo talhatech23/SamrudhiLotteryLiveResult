@@ -33,6 +33,17 @@ module.exports = ({ config }) => ({
         android: {
           enableMinifyInReleaseBuilds: true,
           enableShrinkResourcesInReleaseBuilds: true,
+          // R8 strips Room's generated *_Impl classes, which are loaded by
+          // reflection. WorkManager (pulled in by Firebase/AdMob) then crashes
+          // on launch: "Failed to create an instance of
+          // androidx.work.impl.WorkDatabase". Keep them.
+          extraProguardRules: [
+            '-keep class * extends androidx.room.RoomDatabase { <init>(); }',
+            '-keep class androidx.work.impl.WorkDatabase_Impl { *; }',
+            '-keep class androidx.work.** { *; }',
+            '-keep class androidx.room.** { *; }',
+            '-dontwarn androidx.room.paging.**',
+          ].join('\n'),
         },
       },
     ],
